@@ -1,0 +1,268 @@
+
+/* =================================
+   RESET
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =================================
+   BODY
+================================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+/* =================================
+   HEADER
+================================= */
+body > header {
+    background: linear-gradient(135deg, #142d4e, #245b91);
+    color: white;
+    padding: 28px 20px;
+    border-bottom: 4px solid #e4a853;
+}
+
+body > header h1 {
+    max-width: 900px;
+    margin: auto;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+nav {
+    max-width: 900px;
+    margin: auto;
+    padding: 12px 0;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #245b91;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #e4a853;
+    color: #142d4e;
+}
+
+/* =================================
+   MAIN
+================================= */
+main {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* =================================
+   SECTION
+================================= */
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* =================================
+   IMAGE
+================================= */
+main img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+/* =================================
+   HEADING
+================================= */
+h2 {
+    color: #1d4e89;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+h3 {
+    color: #245b91;
+    margin-bottom: 8px;
+}
+
+/* =================================
+   PROJECT
+================================= */
+#project {
+    margin-top: 30px;
+}
+
+article {
+    padding: 18px 0;
+    border-bottom: 1px solid #dce3ed;
+    transition: 0.3s ease;
+}
+
+article:hover {
+    padding-left: 12px;
+    background-color: #f5f8fc;
+}
+
+article:last-child {
+    border-bottom: none;
+}
+
+/* =================================
+   FORM
+================================= */
+form {
+    margin-top: 20px;
+}
+
+form p {
+    margin-bottom: 15px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccd5e0;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #245b91;
+    box-shadow: 0 0 0 3px rgba(36, 91, 145, 0.12);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* =================================
+   BUTTON
+================================= */
+button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    background-color: #245b91;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button[type="reset"] {
+    background-color: #8492a6;
+}
+
+button:hover {
+    background-color: #e4a853;
+    color: #142d4e;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   ASIDE
+================================= */
+aside {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-left: 5px solid #e4a853;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* =================================
+   FOOTER
+================================= */
+footer {
+    padding: 25px;
+    text-align: center;
+    background-color: #142d4e;
+    color: white;
+    font-size: 14px;
+}
+
+/* =================================
+   HR
+================================= */
+hr {
+    display: none;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+@media (max-width: 700px) {
+
+    body > header h1 {
+        font-size: 22px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    main {
+        margin-top: 20px;
+        padding: 0 15px;
+    }
+
+    main img {
+        margin: 15px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    aside {
+        margin: 20px 15px;
+    }
+}
