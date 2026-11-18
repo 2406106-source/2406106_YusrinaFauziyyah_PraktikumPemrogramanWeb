@@ -1,0 +1,250 @@
+
+/* 1. Pengaturan dasar halaman */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+    padding: 40px 16px;
+}
+
+/* 2. Posisi kartu utama */
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 3. Kartu aplikasi */
+.todo-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* 4. Judul aplikasi */
+h1 {
+    color: #2453e6;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #64748b;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+/* 5. Penghitung tugas */
+.task-counter {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #dbeafe;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* 6. Formulir tambah tugas */
+.todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#taskInput:focus {
+    border-color: #2453e6;
+    box-shadow: 0 0 0 3px rgba(36, 83, 230, 0.12);
+}
+
+#taskInput.error {
+    border-color: #dc2626;
+}
+
+/* 7. Pengaturan tombol */
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Tombol Tambah */
+.add-btn {
+    padding: 12px 20px;
+    background-color: #2453e6;
+    color: white;
+    font-size: 14px;
+}
+
+.add-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* 8. Pesan validasi */
+.input-error {
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+/* 9. Daftar tugas */
+.todo-list {
+    list-style: none;
+    margin-top: 18px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Setiap item tugas */
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background-color: #ffffff;
+    overflow-wrap: anywhere;
+}
+
+/* Teks tugas */
+.todo-text {
+    flex: 1;
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Tugas yang sudah selesai */
+.todo-item.completed {
+    background-color: #f8fafc;
+}
+
+.todo-item.completed .todo-text {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+/* Wadah tombol Selesai dan Hapus */
+.todo-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+/* Tombol Selesai dan Batal */
+.action-btn {
+    padding: 8px 10px;
+    font-size: 12px;
+    color: white;
+}
+
+.complete-btn {
+    background-color: #16a34a;
+}
+
+.complete-btn:hover {
+    background-color: #15803d;
+}
+
+/* Tombol Hapus */
+.delete-btn {
+    background-color: #dc2626;
+}
+
+.delete-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* 10. Tombol Bersihkan Tugas Selesai */
+.clear-btn {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: #e2e8f0;
+    color: #334155;
+    font-size: 14px;
+}
+
+.clear-btn:hover {
+    background-color: #cbd5e1;
+}
+
+/* 11. Tampilan pada layar HP */
+@media (max-width: 480px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .todo-card {
+        padding: 20px 16px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .todo-form {
+        gap: 8px;
+    }
+
+    #taskInput {
+        padding: 11px;
+        font-size: 13px;
+    }
+
+    .add-btn {
+        padding: 11px 14px;
+        font-size: 13px;
+    }
+
+    .todo-item {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .todo-actions {
+        gap: 5px;
+    }
+
+    .action-btn {
+        padding: 8px;
+        font-size: 11px;
+    }
+}

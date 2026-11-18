@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Tracker - Modul 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>Portfolio Project Tracker</h1>
+            <p>Dashboard Pengelolaan Proyek Digital</p>
+        </header>
+
+        <!-- Statistik Proyek -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Proyek</h3>
+                <p id="stat-total-projects">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Anggaran</h3>
+                <p id="stat-total-budget">Rp 0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Proyek Selesai</h3>
+                <p id="stat-completed-projects">0</p>
+            </div>
+        </section>
+
+        <!-- Form Tambah Proyek -->
+        <section class="form-section">
+            <h2>Tambah Proyek Baru</h2>
+
+            <form id="project-form">
+
+                <div class="form-group">
+                    <label for="project-title">Judul Proyek</label>
+                    <input
+                        type="text"
+                        id="project-title"
+                        placeholder="Masukkan judul proyek"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="project-category">Kategori</label>
+                    <select id="project-category" required>
+                        <option value="Web App">Web App</option>
+                        <option value="Mobile App">Mobile App</option>
+                        <option value="Desktop App">Desktop App</option>
+                        <option value="UI/UX Design">UI/UX Design</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="project-budget">Estimasi Anggaran (Rp)</label>
+                    <input
+                        type="number"
+                        id="project-budget"
+                        placeholder="Contoh: 2500000"
+                        min="1"
+                        required
+                    >
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="project-completed">
+                    <label for="project-completed">Sudah Selesai</label>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Tambahkan Proyek
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Pencarian Proyek -->
+        <section class="project-section">
+            <h2>Daftar Proyek</h2>
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Cari nama proyek..."
+            >
+
+            <!-- Filter Kategori -->
+            <div class="filter-group">
+                <button class="btn-filter active" data-category="Semua">
+                    Semua Proyek
+                </button>
+
+                <button class="btn-filter" data-category="Web App">
+                    Web App
+                </button>
+
+                <button class="btn-filter" data-category="Desktop App">
+                    Desktop App
+                </button>
+
+                <button class="btn-filter" data-category="Mobile App">
+                    Mobile App
+                </button>
+
+                <button class="btn-filter" data-category="UI/UX Design">
+                    UI/UX Design
+                </button>
+            </div>
+
+            <!-- Daftar Kartu Proyek -->
+            <div id="project-list"></div>
+
+        </section>
+
+        <footer>
+            <p>Praktikum Pemrograman Web - Pertemuan 4</p>
+            <p>Yusrina Fauziyyah | 2606106</p>
+        </footer>
+
+    </main>
+
+   <script src="olah_data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aplikasi To-Do List - Modul 5</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+<body>
+    <main class="container">
+        <section class="todo-card">
+
+            <!-- Judul aplikasi -->
+            <h1>Daftar Tugas Saya</h1>
+
+            <p class="subtitle">
+                Catat dan kelola tugas harianmu dengan mudah.
+            </p>
+
+            <!-- Penghitung jumlah tugas -->
+            <div id="taskCounter" class="task-counter">
+                Total: 0 Tugas | Selesai: 0 | Belum Selesai: 0
+            </div>
+
+            <!-- Form tambah tugas -->
+            <form id="todoForm" class="todo-form">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Ketikkan tugas baru Anda..."
+                    autocomplete="off"
+                >
+                <button type="submit" class="add-btn">
+                    Tambah
+                </button>
+            </form>
+
+            <!-- Pesan validasi -->
+            <p id="inputError" class="input-error" style="display: none;"></p>
+
+            <!-- Daftar tugas -->
+            <ul id="todoList" class="todo-list"></ul>
+
+            <!-- Tombol membersihkan tugas selesai -->
+            <button
+                type="button"
+                id="clearCompleted"
+                class="clear-btn"
+            >
+                Bersihkan Tugas Selesai
+            </button>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
